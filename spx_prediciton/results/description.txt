@@ -1,0 +1,7 @@
+Another tunning has been performed to make the actuality and prediction percentage consistent.
+Signal files:
+long_only.csv - long only signal with 1 as long and 0 as neutral
+long_short.csv - replace 0 with -1 as short in the above file
+long_short_2.csv - replace 0 with -1 as short excluding the period model does not perform well (2015-2016)
+Long short one probably has larger volatility. The overal return is larger while the sharp ratio might be smaller.
+Besides, I believe that we can have better results with classification of three classes as long, neutral and short.
