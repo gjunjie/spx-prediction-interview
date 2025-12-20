@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large data files (exclude from repository)
+*.csv
+!sample_data.csv
+!stats_calc/sample_data.csv
+*.xlsx
+*.xls
+
+# Large output files
+stats_calc/rolling_cov.csv
+stats_calc/covariance_data.csv
+stats_calc/blended_vars.csv
+stats_calc/preprocess_data.csv
+stats_calc/data.csv
+stats_calc/PSD_result.csv
+stats_calc/test.csv
+spx_prediciton/dataset/energydata_complete.csv
+spx_prediciton/dataset/Processed_S&P.csv
+
+# Model files (uncomment if models are too large)
+# *.pkl
+# *.h5
+# *.model
+
+# Document files
+*.docx
+*.pdf
+
