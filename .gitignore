@@ -84,3 +84,10 @@ spx_prediciton/dataset/Processed_S&P.csv
 *.docx
 *.pdf
 
+# Result files and directories
+**/results/
+**/output/
+*.md
+!README.md
+!**/README.md
+
