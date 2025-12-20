@@ -171,18 +171,3 @@ The results include three signal files for different trading strategies:
 
 **Note**: The long-short strategy may exhibit higher volatility. While overall returns may be larger, the Sharpe ratio might be smaller. Future improvements could include a three-class classification system (long, neutral, short) for better results.
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## License
-
-[Specify your license here]
-
-## Contact
-
-[Add contact information if needed]
-
